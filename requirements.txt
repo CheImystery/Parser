@@ -1,0 +1,8 @@
+feedparser==6.0.8
+minio==7.2.18
+aiohttp==3.9.1
+asyncio==3.4.3
+newspaper3k==0.2.8
+tenacity==8.4.1
+PyYAML==6.0.1
+beautifulsoup4==4.12.2

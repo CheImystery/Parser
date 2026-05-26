@@ -1,0 +1,15 @@
+minio:
+  endpoint: "localhost:9000"
+  access_key: "minioadmin"
+  secret_key: "minioadmin"
+  secure: false
+  bucket: "rss-articles"
+
+sources:
+  - name: "habr"
+    rss_url: "https://hubr.com/ru/rss/hub/python"
+    scan_interval_minutes: 30
+
+logging:
+  level: "INFO"
+  file: "parser.log"
